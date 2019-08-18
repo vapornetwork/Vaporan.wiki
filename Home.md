@@ -1,1 +1,1 @@
-Docs are located at **_[here](https://vapor-1.gitbook.io/vapor-docs/)_**
+Docs are located **_[here](https://vapor-1.gitbook.io/vapor-docs/)_**
